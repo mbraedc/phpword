@@ -53,6 +53,7 @@ class TextBox extends Image
         }
 
         $styleWriter->write();
+        $styleWriter->writeFill();
         $styleWriter->writeBorder();
 
         $xmlWriter->startElement('v:textbox');

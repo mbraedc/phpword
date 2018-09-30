@@ -88,6 +88,13 @@ class TextBox extends Image
     }
 
     /**
+     * fill color
+     *
+     * @var string
+     */
+    private $fillColor;
+
+    /**
      * Set margin top.
      */
     public function setInnerMarginTop(?int $value = null): void
@@ -223,5 +230,25 @@ class TextBox extends Image
     public function getBorderColor(): ?string
     {
         return $this->borderColor;
+    }
+
+    /**
+     * Set fill color.
+     *
+     * @param string $value
+     */
+    public function setFillColor($value = null)
+    {
+        $this->fillColor = $value;
+    }
+
+    /**
+     * Get fill color
+     *
+     * @return string
+     */
+    public function getFillColor()
+    {
+        return $this->fillColor;
     }
 }
